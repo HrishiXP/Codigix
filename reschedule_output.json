@@ -1,0 +1,31 @@
+{
+    "message": "Rescheduling successful",
+    "schedule": [
+        {
+            "operation_id": "OP1_P1",
+            "machine_id": "M2",
+            "start_day": 4,
+            "end_day": 6,
+            "project_id": "P1"
+        },
+        {
+            "operation_id": "OP1_P2",
+            "machine_id": "M2",
+            "start_day": 1,
+            "end_day": 4,
+            "project_id": "P2"
+        },
+        {
+            "operation_id": "OP1_P3",
+            "machine_id": "M1",
+            "start_day": 1,
+            "end_day": 3,
+            "project_id": "P3"
+        }
+    ],
+    "impact_analysis": {
+        "total_delay_cost": 0,
+        "projects_impacted": [],
+        "reasoning": "Schedule optimized to minimize total delay cost."
+    }
+}

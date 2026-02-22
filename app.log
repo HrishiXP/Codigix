@@ -1,0 +1,235 @@
+nohup: ignoring input
+Starting Backend (Node.js)...
+npm WARN EBADENGINE Unsupported engine {
+npm WARN EBADENGINE   package: 'body-parser@2.2.2',
+npm WARN EBADENGINE   required: { node: '>=18' },
+npm WARN EBADENGINE   current: { node: 'v16.20.2', npm: '8.19.4' }
+npm WARN EBADENGINE }
+npm WARN EBADENGINE Unsupported engine {
+npm WARN EBADENGINE   package: 'bson@7.2.0',
+npm WARN EBADENGINE   required: { node: '>=20.19.0' },
+npm WARN EBADENGINE   current: { node: 'v16.20.2', npm: '8.19.4' }
+npm WARN EBADENGINE }
+npm WARN EBADENGINE Unsupported engine {
+npm WARN EBADENGINE   package: 'content-disposition@1.0.1',
+npm WARN EBADENGINE   required: { node: '>=18' },
+npm WARN EBADENGINE   current: { node: 'v16.20.2', npm: '8.19.4' }
+npm WARN EBADENGINE }
+npm WARN EBADENGINE Unsupported engine {
+npm WARN EBADENGINE   package: 'express@5.2.1',
+npm WARN EBADENGINE   required: { node: '>= 18' },
+npm WARN EBADENGINE   current: { node: 'v16.20.2', npm: '8.19.4' }
+npm WARN EBADENGINE }
+npm WARN EBADENGINE Unsupported engine {
+npm WARN EBADENGINE   package: 'finalhandler@2.1.1',
+npm WARN EBADENGINE   required: { node: '>= 18.0.0' },
+npm WARN EBADENGINE   current: { node: 'v16.20.2', npm: '8.19.4' }
+npm WARN EBADENGINE }
+npm WARN EBADENGINE Unsupported engine {
+npm WARN EBADENGINE   package: 'kareem@3.2.0',
+npm WARN EBADENGINE   required: { node: '>=18.0.0' },
+npm WARN EBADENGINE   current: { node: 'v16.20.2', npm: '8.19.4' }
+npm WARN EBADENGINE }
+npm WARN EBADENGINE Unsupported engine {
+npm WARN EBADENGINE   package: 'merge-descriptors@2.0.0',
+npm WARN EBADENGINE   required: { node: '>=18' },
+npm WARN EBADENGINE   current: { node: 'v16.20.2', npm: '8.19.4' }
+npm WARN EBADENGINE }
+npm WARN EBADENGINE Unsupported engine {
+npm WARN EBADENGINE   package: 'mime-types@3.0.2',
+npm WARN EBADENGINE   required: { node: '>=18' },
+npm WARN EBADENGINE   current: { node: 'v16.20.2', npm: '8.19.4' }
+npm WARN EBADENGINE }
+npm WARN EBADENGINE Unsupported engine {
+npm WARN EBADENGINE   package: 'mongodb@7.0.0',
+npm WARN EBADENGINE   required: { node: '>=20.19.0' },
+npm WARN EBADENGINE   current: { node: 'v16.20.2', npm: '8.19.4' }
+npm WARN EBADENGINE }
+npm WARN EBADENGINE Unsupported engine {
+npm WARN EBADENGINE   package: 'mongodb-connection-string-url@7.0.1',
+npm WARN EBADENGINE   required: { node: '>=20.19.0' },
+npm WARN EBADENGINE   current: { node: 'v16.20.2', npm: '8.19.4' }
+npm WARN EBADENGINE }
+npm WARN EBADENGINE Unsupported engine {
+npm WARN EBADENGINE   package: 'mongoose@9.2.1',
+npm WARN EBADENGINE   required: { node: '>=20.19.0' },
+npm WARN EBADENGINE   current: { node: 'v16.20.2', npm: '8.19.4' }
+npm WARN EBADENGINE }
+npm WARN EBADENGINE Unsupported engine {
+npm WARN EBADENGINE   package: 'mquery@6.0.0',
+npm WARN EBADENGINE   required: { node: '>=20.19.0' },
+npm WARN EBADENGINE   current: { node: 'v16.20.2', npm: '8.19.4' }
+npm WARN EBADENGINE }
+npm WARN EBADENGINE Unsupported engine {
+npm WARN EBADENGINE   package: 'router@2.2.0',
+npm WARN EBADENGINE   required: { node: '>= 18' },
+npm WARN EBADENGINE   current: { node: 'v16.20.2', npm: '8.19.4' }
+npm WARN EBADENGINE }
+npm WARN EBADENGINE Unsupported engine {
+npm WARN EBADENGINE   package: 'send@1.2.1',
+npm WARN EBADENGINE   required: { node: '>= 18' },
+npm WARN EBADENGINE   current: { node: 'v16.20.2', npm: '8.19.4' }
+npm WARN EBADENGINE }
+npm WARN EBADENGINE Unsupported engine {
+npm WARN EBADENGINE   package: 'serve-static@2.2.1',
+npm WARN EBADENGINE   required: { node: '>= 18' },
+npm WARN EBADENGINE   current: { node: 'v16.20.2', npm: '8.19.4' }
+npm WARN EBADENGINE }
+npm WARN EBADENGINE Unsupported engine {
+npm WARN EBADENGINE   package: 'tr46@5.1.1',
+npm WARN EBADENGINE   required: { node: '>=18' },
+npm WARN EBADENGINE   current: { node: 'v16.20.2', npm: '8.19.4' }
+npm WARN EBADENGINE }
+npm WARN EBADENGINE Unsupported engine {
+npm WARN EBADENGINE   package: 'whatwg-url@14.2.0',
+npm WARN EBADENGINE   required: { node: '>=18' },
+npm WARN EBADENGINE   current: { node: 'v16.20.2', npm: '8.19.4' }
+npm WARN EBADENGINE }
+
+up to date, audited 97 packages in 777ms
+
+27 packages are looking for funding
+  run `npm fund` for details
+
+found 0 vulnerabilities
+Starting AI Engine (Python FastAPI)...
+[dotenv@17.3.1] injecting env (0) from .env -- tip: 🔐 prevent building .env in docker: https://dotenvx.com/prebuild
+Server running on port 5000
+Requirement already satisfied: fastapi in ./venv/lib/python3.10/site-packages (0.129.2)
+Requirement already satisfied: uvicorn in ./venv/lib/python3.10/site-packages (0.41.0)
+Requirement already satisfied: ortools in ./venv/lib/python3.10/site-packages (9.15.6755)
+Requirement already satisfied: pydantic in ./venv/lib/python3.10/site-packages (2.12.5)
+Requirement already satisfied: typing-extensions>=4.8.0 in ./venv/lib/python3.10/site-packages (from fastapi) (4.15.0)
+Requirement already satisfied: typing-inspection>=0.4.2 in ./venv/lib/python3.10/site-packages (from fastapi) (0.4.2)
+Requirement already satisfied: annotated-doc>=0.0.2 in ./venv/lib/python3.10/site-packages (from fastapi) (0.0.4)
+Requirement already satisfied: starlette<1.0.0,>=0.40.0 in ./venv/lib/python3.10/site-packages (from fastapi) (0.52.1)
+Requirement already satisfied: click>=7.0 in ./venv/lib/python3.10/site-packages (from uvicorn) (8.3.1)
+Requirement already satisfied: h11>=0.8 in ./venv/lib/python3.10/site-packages (from uvicorn) (0.16.0)
+Requirement already satisfied: numpy>=2.0.2 in ./venv/lib/python3.10/site-packages (from ortools) (2.2.6)
+Requirement already satisfied: pandas>=2.0.0 in ./venv/lib/python3.10/site-packages (from ortools) (2.3.3)
+Requirement already satisfied: absl-py>=2.0.0 in ./venv/lib/python3.10/site-packages (from ortools) (2.4.0)
+Requirement already satisfied: protobuf<6.34,>=6.33.1 in ./venv/lib/python3.10/site-packages (from ortools) (6.33.5)
+Requirement already satisfied: immutabledict>=3.0.0 in ./venv/lib/python3.10/site-packages (from ortools) (4.3.1)
+Requirement already satisfied: annotated-types>=0.6.0 in ./venv/lib/python3.10/site-packages (from pydantic) (0.7.0)
+Requirement already satisfied: pydantic-core==2.41.5 in ./venv/lib/python3.10/site-packages (from pydantic) (2.41.5)
+Requirement already satisfied: python-dateutil>=2.8.2 in ./venv/lib/python3.10/site-packages (from pandas>=2.0.0->ortools) (2.9.0.post0)
+Requirement already satisfied: pytz>=2020.1 in ./venv/lib/python3.10/site-packages (from pandas>=2.0.0->ortools) (2025.2)
+Requirement already satisfied: tzdata>=2022.7 in ./venv/lib/python3.10/site-packages (from pandas>=2.0.0->ortools) (2025.3)
+Requirement already satisfied: anyio<5,>=3.6.2 in ./venv/lib/python3.10/site-packages (from starlette<1.0.0,>=0.40.0->fastapi) (4.12.1)
+Requirement already satisfied: idna>=2.8 in ./venv/lib/python3.10/site-packages (from anyio<5,>=3.6.2->starlette<1.0.0,>=0.40.0->fastapi) (3.11)
+Requirement already satisfied: exceptiongroup>=1.0.2 in ./venv/lib/python3.10/site-packages (from anyio<5,>=3.6.2->starlette<1.0.0,>=0.40.0->fastapi) (1.3.1)
+Requirement already satisfied: six>=1.5 in ./venv/lib/python3.10/site-packages (from python-dateutil>=2.8.2->pandas>=2.0.0->ortools) (1.17.0)
+Starting Frontend (React/Vite)...
+INFO:     Will watch for changes in these directories: ['/home/hrishikesh/project45/ai_engine']
+INFO:     Uvicorn running on http://127.0.0.1:8000 (Press CTRL+C to quit)
+INFO:     Started reloader process [30044] using StatReload
+INFO:     Started server process [30053]
+INFO:     Waiting for application startup.
+INFO:     Application startup complete.
+npm WARN EBADENGINE Unsupported engine {
+npm WARN EBADENGINE   package: 'cookie@1.1.1',
+npm WARN EBADENGINE   required: { node: '>=18' },
+npm WARN EBADENGINE   current: { node: 'v16.20.2', npm: '8.19.4' }
+npm WARN EBADENGINE }
+npm WARN EBADENGINE Unsupported engine {
+npm WARN EBADENGINE   package: 'postcss-load-config@6.0.1',
+npm WARN EBADENGINE   required: { node: '>= 18' },
+npm WARN EBADENGINE   current: { node: 'v16.20.2', npm: '8.19.4' }
+npm WARN EBADENGINE }
+npm WARN EBADENGINE Unsupported engine {
+npm WARN EBADENGINE   package: 'react-router@7.13.0',
+npm WARN EBADENGINE   required: { node: '>=20.0.0' },
+npm WARN EBADENGINE   current: { node: 'v16.20.2', npm: '8.19.4' }
+npm WARN EBADENGINE }
+npm WARN EBADENGINE Unsupported engine {
+npm WARN EBADENGINE   package: 'react-router-dom@7.13.0',
+npm WARN EBADENGINE   required: { node: '>=20.0.0' },
+npm WARN EBADENGINE   current: { node: 'v16.20.2', npm: '8.19.4' }
+npm WARN EBADENGINE }
+npm WARN EBADENGINE Unsupported engine {
+npm WARN EBADENGINE   package: 'recharts@3.7.0',
+npm WARN EBADENGINE   required: { node: '>=18' },
+npm WARN EBADENGINE   current: { node: 'v16.20.2', npm: '8.19.4' }
+npm WARN EBADENGINE }
+
+up to date, audited 381 packages in 2s
+
+128 packages are looking for funding
+  run `npm fund` for details
+
+11 vulnerabilities (2 moderate, 9 high)
+
+To address all issues (including breaking changes), run:
+  npm audit fix --force
+
+Run `npm audit` for details.
+All services started!
+Backend: http://localhost:5000
+AI Engine: http://localhost:8000
+Frontend: http://localhost:5173
+Press Ctrl+C to stop all services.
+
+> frontend@0.0.0 dev
+> vite --open
+
+
+  VITE v4.5.14  ready in 361 ms
+
+  ➜  Local:   http://localhost:5173/
+  ➜  Network: use --host to expose
+INFO:     127.0.0.1:44644 - "POST /api/optimize HTTP/1.1" 200 OK
+INFO:     127.0.0.1:37492 - "POST /api/optimize HTTP/1.1" 200 OK
+INFO:     127.0.0.1:37498 - "POST /api/optimize HTTP/1.1" 200 OK
+INFO:     127.0.0.1:34492 - "POST /api/optimize HTTP/1.1" 200 OK
+INFO:     127.0.0.1:34496 - "POST /api/optimize HTTP/1.1" 200 OK
+INFO:     127.0.0.1:34506 - "POST /api/optimize HTTP/1.1" 200 OK
+INFO:     127.0.0.1:34514 - "POST /api/optimize HTTP/1.1" 200 OK
+INFO:     127.0.0.1:34524 - "POST /api/optimize HTTP/1.1" 200 OK
+INFO:     127.0.0.1:34530 - "POST /api/optimize HTTP/1.1" 200 OK
+INFO:     127.0.0.1:34532 - "POST /api/optimize HTTP/1.1" 200 OK
+INFO:     127.0.0.1:34538 - "POST /api/optimize HTTP/1.1" 200 OK
+INFO:     127.0.0.1:34548 - "POST /api/optimize HTTP/1.1" 200 OK
+INFO:     127.0.0.1:34556 - "POST /api/optimize HTTP/1.1" 200 OK
+INFO:     127.0.0.1:34564 - "POST /api/optimize HTTP/1.1" 200 OK
+INFO:     127.0.0.1:34574 - "POST /api/optimize HTTP/1.1" 200 OK
+INFO:     127.0.0.1:55626 - "POST /api/optimize HTTP/1.1" 200 OK
+WARNING:  StatReload detected changes in 'main.py'. Reloading...
+INFO:     Shutting down
+INFO:     Waiting for application shutdown.
+INFO:     Application shutdown complete.
+INFO:     Finished server process [30053]
+INFO:     Started server process [31119]
+INFO:     Waiting for application startup.
+INFO:     Application startup complete.
+12:44:20 PM [vite] hmr update /src/App.jsx, /src/index.css
+WARNING:  StatReload detected changes in 'main.py'. Reloading...
+INFO:     Shutting down
+INFO:     Waiting for application shutdown.
+INFO:     Application shutdown complete.
+INFO:     Finished server process [31119]
+INFO:     Started server process [32868]
+INFO:     Waiting for application startup.
+INFO:     Application startup complete.
+INFO:     127.0.0.1:52562 - "POST /api/optimize HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58556 - "POST /api/optimize HTTP/1.1" 200 OK
+INFO:     127.0.0.1:37700 - "POST /api/optimize HTTP/1.1" 200 OK
+INFO:     127.0.0.1:37716 - "POST /api/optimize HTTP/1.1" 200 OK
+INFO:     127.0.0.1:37720 - "POST /api/optimize HTTP/1.1" 200 OK
+INFO:     127.0.0.1:37732 - "POST /api/optimize HTTP/1.1" 200 OK
+INFO:     127.0.0.1:37744 - "POST /api/optimize HTTP/1.1" 200 OK
+INFO:     127.0.0.1:37756 - "POST /api/optimize HTTP/1.1" 200 OK
+INFO:     127.0.0.1:51526 - "POST /api/optimize HTTP/1.1" 200 OK
+INFO:     127.0.0.1:51536 - "POST /api/optimize HTTP/1.1" 200 OK
+INFO:     127.0.0.1:51548 - "POST /api/optimize HTTP/1.1" 200 OK
+INFO:     127.0.0.1:51556 - "POST /api/optimize HTTP/1.1" 200 OK
+INFO:     127.0.0.1:51562 - "POST /api/optimize HTTP/1.1" 200 OK
+INFO:     127.0.0.1:51566 - "POST /api/optimize HTTP/1.1" 200 OK
+INFO:     127.0.0.1:51576 - "POST /api/optimize HTTP/1.1" 200 OK
+INFO:     127.0.0.1:60230 - "POST /api/optimize HTTP/1.1" 200 OK
+INFO:     127.0.0.1:51092 - "POST /api/optimize HTTP/1.1" 200 OK
+INFO:     127.0.0.1:51108 - "POST /api/optimize HTTP/1.1" 200 OK
+INFO:     Shutting down
+INFO:     Waiting for application shutdown.
+INFO:     Application shutdown complete.
+INFO:     Finished server process [32868]
+INFO:     Stopping reloader process [30044]
